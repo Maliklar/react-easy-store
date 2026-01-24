@@ -7,7 +7,6 @@ function App() {
       <h1>React Easy Store Test</h1>
       <div className="relative flex flex-col gap-5">
         <Box />
-
         <Box />
       </div>
     </div>
