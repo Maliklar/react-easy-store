@@ -6,12 +6,12 @@ import type StateStore from "./StateStore";
 import StoreEvent from "./StoreEvent";
 
 export default class WindowStore<T> {
-  public stateStore: StateStore<T>;
+  public stateStore?: StateStore<T>;
   private wStore: T;
   public eventName: string;
   private event: StoreEvent<T>;
 
-  constructor(wStore: T, stateStore: StateStore<T>, eventName: string) {
+  constructor(wStore: T, eventName: string, stateStore?: StateStore<T>) {
     this.wStore = wStore;
     this.stateStore = stateStore;
     this.eventName = eventName;
@@ -20,7 +20,7 @@ export default class WindowStore<T> {
 
   set(data: T) {
     this.wStore = data;
-    this.stateStore.set(data);
+    if (this.stateStore) this.stateStore.set(data);
     this.event.value = data;
     window.dispatchEvent(this.event);
     return data;

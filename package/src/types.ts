@@ -2,7 +2,7 @@
  * @author Malik Elbadri
  */
 
-import type { DBStore } from "browser-async-db";
+import type { DBStore } from "promise-idb";
 import type { Dispatch, SetStateAction } from "react";
 
 export type StoreSchema<T> = {
