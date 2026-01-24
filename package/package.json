@@ -1,7 +1,7 @@
 {
   "name": "react-vault-store",
-  "version": "1.0.0",
-  "description": "",
+  "version": "1.0.1",
+  "description": "A lightweight, type-safe state management library for React with built-in IndexedDB persistence support.",
   "homepage": "https://github.com/Maliklar/react-easy-store#readme",
   "bugs": {
     "url": "https://github.com/Maliklar/react-easy-store/issues"
